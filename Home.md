@@ -51,3 +51,6 @@
 
 
 
+***
+
+### Haz click en: [Página 2](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/wiki/P%C3%A1gina-2)
