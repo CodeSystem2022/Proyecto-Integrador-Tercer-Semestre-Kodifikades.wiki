@@ -58,6 +58,10 @@
 ![confirmarEliminar](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/527e3c81-f174-4d6a-a804-8028243be4ae)
 
 
+## Base de datos "empleados" en pgAdmin  
+![basedatos](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/49ef1072-0ff3-4e2e-b776-a84f9b00370d)
+
+
 ##  Librerías necesarias para el uso del programa
 
 * ### `pip install psycopg2`  
