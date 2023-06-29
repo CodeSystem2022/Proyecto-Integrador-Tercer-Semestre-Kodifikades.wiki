@@ -41,9 +41,12 @@
 ![visualizador](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/fe9684ee-36bd-471e-ab1e-2308a021ee9f)
  
 
+## Base de datos (PostgreSQL)
+![database](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/c3acf0ea-e4e5-4761-9e81-611726ddae8b)
+
+
 ## Logos  
 ![logos](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/5a50caec-b8da-498e-b6b9-b232b5bf5e0f)
-
 
 
 ## Buscar ID
