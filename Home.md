@@ -50,6 +50,10 @@
 ![buscar id](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/70d3462c-3bba-4970-a57e-76845656b07a)
 
 
+### Ventanas Emergentes  
+![datosObligatorios](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/a30161bf-f90c-44a2-bde9-7b80b82d3585)  
+![confirmarEliminar](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/527e3c81-f174-4d6a-a804-8028243be4ae)
+
 
 ***
 
