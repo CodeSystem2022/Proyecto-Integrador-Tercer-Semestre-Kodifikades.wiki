@@ -84,7 +84,7 @@ Este botón nos permite cargar todos los datos del empleado que hayamos introduc
 Podemos buscar empleados de varias formas. La primera es buscar por número de ID. También podemos buscar por el nombre, apellido, DNI. Otra función interesante es que podemos buscar por estado y departamento. Esto es especialmente útil porque por ejemplo, en un momento determinado tal vez necesitemos saber que personas trabajan en el departamento de "Sistemas" o que empleados están con el estado "Licencia".
 
 ## Visualizador
-El visualizador es una parte muy importante del programa ya que nos permite observar todos los datos cargados de la misma forma en como los veríamos directamente de la base de datos. Tambien nos permite interactuar con los mismos, pudiendo seleccionar un registro, eliminarlo, actualizarlo, etc.
+El visualizador es una parte muy importante del programa, ya que nos permite observar todos los datos cargados de la misma forma en como los veríamos directamente de la base de datos. También nos permite interactuar con los mismos, pudiendo seleccionar un registro, eliminarlo, actualizarlo, etc.
 
 ## Gracias por haber leído nuestra Wiki:heart:
 ![kodifikades](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/0c3a76ca-54ea-44af-ab48-db091b5589b0)
