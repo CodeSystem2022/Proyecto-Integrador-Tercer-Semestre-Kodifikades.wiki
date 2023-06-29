@@ -18,7 +18,7 @@
 
 
 ## Botón Agregar  
-![agregar](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/2964cfd5-38ee-4d01-b404-f50177e38752)
+![agregar](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/2964cfd5-38ee-4d01-b404-f50177e38752)  
 
 
 ## Botón Actualizar  
@@ -69,12 +69,10 @@ En el archivo **conexion.py** se puede editar la configuración para conectarse 
 
 
 ## Botón Agregar  
-Este botón nos permite añadir nuevos empleados. Es posible realizar una insersión rápida (unicamente con el nombre, apellido y DNI) esto es muy utíl porque no obliga al usuario a completar todos los datos para agregar una persona.
-Cuando los datos obligatorios no están completados, aparecerá una ventana emergente indicando que debemos completar los campos faltantes
-Al agregar a un empleado el campo ID se auto-incrementa esto quiere decir que la base de datos se encarga de gestionar el número de ID.
+Este botón nos permite añadir nuevos empleados. Es posible realizar una inserción rápida (únicamente con el nombre, apellido y DNI) esto es muy útil porque no obliga al usuario a completar todos los datos para agregar una persona. Cuando los datos obligatorios no están completados, aparecerá una ventana emergente indicando que debemos completar los campos faltantes agregar a un empleado el campo ID se autoincrementa esto quiere decir que la base de datos se encarga de gestionar el número de ID.
 
 ## Botón Actualizar
-Nos permite modificar cualquier campo en todo momento. Para actualizar a un empleado unicamente debemos seleccionarlo y cambiar el dato que deseamos modificar, luego damos click en el botón y los cambios se reflejaran tanto en el visualizador como en la base de datos.
+Nos permite modificar cualquier campo en todo momento. Para actualizar a un empleado únicamente debemos seleccionarlo y cambiar el dato que deseamos modificar, luego damos click en el botón y los cambios se reflejaran tanto en el visualizador como en la base de datos.
 
 ## Botón Eliminar
 Cuando un empleado ya no tiene relación con la empresa es posible borrarlo de la base de datos, para ello debemos seleccionarlo y dar click en el botón eliminar. El programa mostrará una ventana emergente para avisarnos de que estamos a punto de borrar un registro y nos pedirá una confirmación.
@@ -84,6 +82,9 @@ Este botón nos permite cargar todos los datos del empleado que hayamos introduc
 
 ## Botón Buscar
 Podemos buscar empleados de varias formas. La primera es buscar por número de ID. También podemos buscar por el nombre, apellido, DNI. Otra función interesante es que podemos buscar por estado y departamento. Esto es especialmente útil porque por ejemplo, en un momento determinado tal vez necesitemos saber que personas trabajan en el departamento de "Sistemas" o que empleados están con el estado "Licencia".
+
+## Visualizador
+El visualizador es una parte muy importante del programa ya que nos permite observar todos los datos cargados de la misma forma en como los veríamos directamente de la base de datos. Tambien nos permite interactuar con los mismos, pudiendo seleccionar un registro, eliminarlo, actualizarlo, etc.
 
 ## Gracias por haber leído nuestra Wiki:heart:
 ![kodifikades](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/0c3a76ca-54ea-44af-ab48-db091b5589b0)
