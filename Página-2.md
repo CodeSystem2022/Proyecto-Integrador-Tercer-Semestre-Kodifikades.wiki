@@ -16,3 +16,6 @@ Botón Buscar
 Podemos buscar empleados de varias formas. La primera es buscar por número de ID. También podemos buscar por el nombre, apellido, DNI. Otra función interesante es que podemos buscar por estado y departamento. Esto es especialmente útil porque por ejemplo, en un momento determinado tal vez necesitemos saber que personas trabajan en el departamento de "Sistemas" o que empleados están con el estado "Licencia".
 
 
+![kodifikades](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/0c3a76ca-54ea-44af-ab48-db091b5589b0)
+
+
