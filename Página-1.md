@@ -1,4 +1,5 @@
 # KODIFIKADES - Wiki :page_facing_up: - Panel Administración Empleados 
+![kodifikades](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/6246f07b-b41f-4506-b3d8-46397cd0b3e3)
 
 
 ### Interfaz gráfica
