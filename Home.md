@@ -67,9 +67,11 @@
 * ### `pip install psycopg2`  
 * ### `pip install tkinter`  
 * ### `pip install pillow`  
+Para correr el programa se debe ingresar al archivo **main.py** y ejecutar desde ahí.
 
 ## Configuración de PostgreSQL
 En el archivo **conexion.py** se puede editar la configuración para conectarse a PostgreSQL.
+
 
 ![image](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/9b65e6ca-0b5b-47df-91bd-709def664e49)  
 ![conexion](https://github.com/CodeSystem2022/Kodifikades_Proyecto_Python/assets/81488933/95185d5a-4ca0-4565-b1de-b352a774b16c)
